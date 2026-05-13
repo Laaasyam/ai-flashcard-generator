@@ -1,16 +1,20 @@
 # AI Flashcard Generator
 
-An AI-powered study assistant that generates flashcards from lecture notes and PDFs using the OpenAI API.
+An AI-powered study assistant that generates flashcards from lecture notes and PDFs using OpenAI.
+
+---
 
 ## Features
 
+- Upload PDFs
+- Paste lecture notes
 - AI-generated flashcards
-- PDF upload support
-- Subject selection
-- Difficulty selection
-- Downloadable flashcards
-- Interactive Streamlit UI
-- Study statistics dashboard
+- Adjustable difficulty levels
+- Subject customization
+- Beginner to advanced study support
+- Modern Streamlit UI
+
+---
 
 ## Tech Stack
 
@@ -20,47 +24,46 @@ An AI-powered study assistant that generates flashcards from lecture notes and P
 - PyPDF2
 - Git/GitHub
 
+---
+
 ## Screenshots
 
-### Homepage
-![Homepage](screenshots/1-homepage.png)
+### Home Page
+![Home](screenshots/1%20home.png)
 
-### Generated Flashcards
-![Flashcards](screenshots/3-generated-flashcards.png)
+### Flashcard Generation
+![Generated](screenshots/11%20generated.png)
 
-### PDF Upload
-![PDF Upload](screenshots/5-pdf-upload.png)
+---
 
-## How to Run
-
-1. Clone the repository
+## Installation
 
 ```bash
-git clone YOUR_REPO_LINK
-```
+git clone https://github.com/Laasyam/ai-flashcard-generator
 
-2. Install dependencies
+cd ai-flashcard-generator
 
-```bash
 pip install -r requirements.txt
+
+streamlit run app.py
 ```
 
-3. Add your OpenAI API key to a `.env` file
+---
 
-```text
+## Environment Variables
+
+Create a `.env` file in the project folder:
+
+```env
 OPENAI_API_KEY=your_api_key_here
 ```
 
-4. Run the app
-
-```bash
-streamlit run app.py
-```
+---
 
 ## Future Improvements
 
 - Quiz mode
+- Flashcard export
 - User authentication
-- Save flashcard sets
-- Dark mode
-- Flashcard history
+- Database storage
+- Spaced repetition system
